@@ -1,0 +1,23 @@
+Network properties
+	hidden_layers: 8
+	neurons: 32
+	residual_parameter: 5000.0
+	kernel_regularizer: 2
+	regularization_parameter: 0.0
+	batch_size: 36864
+	epochs: 1
+	max_iter: 50
+	activation: sin
+	optimizer: LBFGS
+
+Training Information
+	restart_folder: 
+	Nu_train: 4096
+	Nf_train: 32768
+	Nint_train: 0
+	validation_size: 0
+	train_time: 6.554423093795776
+	error_train: inf
+	error_vars: 0.00029532870394177735
+	error_pde: 52.37583541870117
+

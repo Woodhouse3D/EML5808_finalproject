@@ -1,0 +1,26 @@
+# Fill these values for the experimental run. Units are explicit and must
+# match the values/ranges used by Paper_Equation_param.py.
+time_zero_s: 0.0
+thermocouple_time_column: time_s
+
+
+
+
+process:
+  power_kw: 3.32
+  travel_speed_m_s: 0.0127
+  goldak_a_mm: 3.8 # Goldak b (transverse half-width in mm; Table 3 = 3.8)
+  goldak_b_mm: 1.2 # Goldak c (penetration depth in mm; Table 3 = 1.2)
+  goldak_cf_mm: 6.0 # Goldak af (front length in mm; Table 3 = 6.0)
+  goldak_cr_mm: 12.0 # Goldak ar (rear length in mm; Table 3 = 12.0)
+
+files:
+  thermocouples_csv: validation_data/thermocouples_experiment_first_5s.csv
+  thermocouple_locations_csv: validation_data/thermocouple_locations.csv
+  thermal_camera_csv: null
+  fem_nodes_csv: validation_data/fem_nodes.csv
+  fem_temperatures_csv: validation_data/fem_temperatures.csv
+
+training:
+  use_experimental_thermocouples: true
+  holdout_every_nth_measurement: 5
